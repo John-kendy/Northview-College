@@ -1,0 +1,116 @@
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:#686002c8;
+    color:#080605e3;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 28px;
+    border-bottom:1px solid #3a3a3a;
+    background:#397b07a9;
+}
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+
+.logo{
+    background:#ffffff;
+    color:#111111;
+    padding:10px;
+    border-radius:6px;
+    font-weight:700;
+    letter-spacing:0.5px;
+}
+
+nav a{
+    color:#000000e5;
+    margin-left:18px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.filters{
+    display:flex;
+    gap:12px;
+    padding:10px 28px;
+    background:#3b39b7c6;
+    border-bottom:1px solid #000000;
+}
+
+.filters select,
+.filters input[type="date"]{
+    padding:8px 10px;
+    border:1px solid #4a4a4a;
+    border-radius:6px;
+    background:#423b3b;
+    color:#ffffff;
+}
+
+.events{
+    padding:22px 28px 10px;
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+    max-width:900px;
+    margin:0 auto;
+}
+
+.card{
+    border:1px solid #3f3f3f;
+    padding:14px 16px;
+    border-radius:10px;
+    box-shadow:0 6px 12px rgba(244, 233, 233, 0.15);
+    background:#b1ac148a;
+}
+
+.card h3{
+    margin:0 0 6px;
+    color:#ffffff;
+}
+
+.card p{
+    margin:4px 0;
+    color:#f0f0f0;
+}
+
+button{
+    padding:8px 12px;
+    margin-top:8px;
+    cursor:pointer;
+    border:1px solid #ffffff;
+    background:rgba(255,255,255,0.1);
+    color:#ffffff;
+    border-radius:6px;
+}
+
+.pagination{
+    text-align:center;
+    margin:24px;
+    color:#ffffff;
+}
+
+footer{
+    border-top:1px solid #ffffff;
+    padding:16px;
+    text-align:center;
+    background:#1f1f1f;
+    color:#b1a2a2;
+}
+
+footer a{
+    color:#ffffff;
+    text-decoration:none;
+    margin:0 8px;
+}
+
+.hide{
+    display:none;
+}
